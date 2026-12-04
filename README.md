@@ -1,4 +1,6 @@
-## FreeLing-es_CL is deprecated and has been replaced by [FreeLing es-CL 2027](https://github.com/Linguista/FreeLing-es_CL-2027). FreeLing es-CL 2027 is vastly more powerful and featureful than both this old version of the program and the Chilean Spanish option of normal FreeLing (which was taken from here), and is recommended for work on all Chilean language data.
+## FreeLing-es_CL is deprecated and has been replaced by [FreeLing es-CL 2027](https://github.com/Linguista/FreeLing-es_CL-2027). 
+
+### FreeLing es-CL 2027 is vastly more powerful and featureful than both this old version of the program and the Chilean Spanish option of normal FreeLing (which was taken from here), and is recommended for work on all Chilean language data.
 
 This repo has been left in place for historic reasons.
 
